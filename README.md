@@ -44,4 +44,4 @@ The project follows the Agile/Scrum methodology, using an iterative development 
 
 ## Project Repository
 
-[View Source Code](https://github.com/Jez-z/foodcycle-app)
+[Github Repository](https://github.com/Jez-z/foodcycle-app)
