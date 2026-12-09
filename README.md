@@ -1,4 +1,5 @@
-# FoodCycle — Food Surplus Marketplace
+# FoodCycle
+## Food Surplus Marketplace
 
 FoodCycle is a web-based platform designed to reduce food waste by connecting food sellers who have surplus products with consumers looking for more affordable food options.
 
